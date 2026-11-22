@@ -1,0 +1,10 @@
+# Bot WhatsApp
+BotWhatsapp/node_modules/
+BotWhatsapp/.wwebjs_auth/
+BotWhatsapp/.wwebjs_cache/
+BotWhatsapp/audios/
+BotWhatsapp/.env
+
+# Código ESP32
+codigoEspCaixaDAgua/include/secrets.h
+codigoEspCaixaDAgua/.vscode
