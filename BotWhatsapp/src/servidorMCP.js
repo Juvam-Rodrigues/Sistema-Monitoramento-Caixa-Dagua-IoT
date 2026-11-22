@@ -1,15 +1,15 @@
 
 const { McpServer } = require('@modelcontextprotocol/sdk/server/mcp.js');
 const { StdioServerTransport } = require('@modelcontextprotocol/sdk/server/stdio.js');
-const { consultarVolume } = require('./homeAssistant');
+const {consultarEntidade } = require('./homeAssistant');
 
-// 1. Criar servidor MCP
+// Criar servidor MCP
 const servidor = new McpServer({
     name: 'servidor-caixa-dagua',
     version: '1.0.0'
 });
 
-// 2. Registrar ferramenta
+// Registrar ferramenta
 servidor.registerTool(
     'consultar_volume_caixa',
     {
@@ -18,7 +18,7 @@ servidor.registerTool(
     },
     async () => {
 
-        const volume = await consultarVolume(
+        const volume = await consultarEntidade(
             'sensor.caixa_d_agua_esp32_volume_da_caixa_d_agua'
         );
 
@@ -33,7 +33,30 @@ servidor.registerTool(
     }
 );
 
-// 3. Iniciar comunicação
+servidor.registerTool(
+    'consultar_porcentagem_caixa',
+    {
+        description: 'Consulta a porcentagem atual de água na caixa dágua.',
+        inputSchema: {}
+    },
+    async () => {
+
+        const porcentagem = await consultarEntidade(
+            'sensor.caixa_d_agua_esp32_porcentagem_da_caixa_d_agua'
+        );
+
+        return {
+            content: [
+                {
+                    type: 'text',
+                    text: `📊 A caixa d'água está com *${porcentagem}%* de sua capacidade. 💧`
+                }
+            ]
+        };
+    }
+);
+
+// Iniciar comunicação
 async function iniciarServidor() {
 
     const transporte = new StdioServerTransport();

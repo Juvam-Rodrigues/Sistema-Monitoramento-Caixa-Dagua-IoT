@@ -14,8 +14,9 @@ console.error('HA_TOKEN_ACESSO carregado:', !!process.env.HA_TOKEN_ACESSO);
 
 const url = process.env.HA_URL;
 const token = process.env.HA_TOKEN_ACESSO;
-// Consultar uma entidade do Home Assistant
-async function consultarVolume(entityId) {
+
+// Consultar entidade no Home Assistant
+async function consultarEntidade(entityId) {
 
     try {
         console.error('URL carregada:', !!url);
@@ -41,6 +42,5 @@ async function consultarVolume(entityId) {
         return null;
     }
 }
-
 // Exportar a função
-module.exports = { consultarVolume };
+module.exports = { consultarEntidade };
