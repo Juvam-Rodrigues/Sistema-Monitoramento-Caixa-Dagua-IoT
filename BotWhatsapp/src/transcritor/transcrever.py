@@ -2,6 +2,10 @@
 from faster_whisper import WhisperModel
 import sys
 
+# Configurar saída do terminal em UTF-8
+sys.stdout.reconfigure(encoding="utf-8")
+sys.stderr.reconfigure(encoding="utf-8")
+
 # Carregar modelo Whisper
 modelo = WhisperModel(
     "small",

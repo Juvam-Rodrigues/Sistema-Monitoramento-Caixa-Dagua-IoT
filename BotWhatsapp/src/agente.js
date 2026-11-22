@@ -27,12 +27,21 @@ function consultarHermes(mensagem) {
             {
                 windowsHide: true,
                 timeout: 120000,
-                maxBuffer: 1024 * 1024
+                encoding: 'utf8'
             },
             (erro, stdout, stderr) => {
 
                 if (erro) {
-                    reject(new Error(stderr || erro.message));
+
+                    console.error('Código de saída:', erro.code);
+                    console.error('stdout:', stdout);
+                    console.error('stderr:', stderr);
+                    console.error('Erro completo:', erro);
+
+                    reject(new Error(
+                        stderr || stdout || erro.message
+                    ));
+
                     return;
                 }
 
