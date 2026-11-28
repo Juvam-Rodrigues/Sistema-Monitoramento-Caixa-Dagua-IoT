@@ -5,8 +5,8 @@ require('dotenv').config({
 });
 
 
-const whatsapp = require('./whatsapp');
-const agente = require('./agente');
+const whatsapp = require('./whatsapp/whatsapp');
+const agente = require('./agente/agente');
 
 // Inicializar WhatsApp
 whatsapp.initialize();
