@@ -27,3 +27,24 @@ A ideia é acompanhar o volume de água em tempo real, consultar informações p
 | Node.js | Desenvolvimento do bot e integração |
 | WhatsApp Web.js | Comunicação pelo WhatsApp |
 | Python | Modelo de IA Whisper para tradução de aúdio para texto |
+
+
+## 🔐 Configuração das credenciais
+
+Antes de executar o projeto, configure os arquivos de credenciais.
+
+### Bot WhatsApp
+
+1. Entre na pasta `BotWhatsapp`.
+2. Copie `.env.example` para `.env`.
+3. Preencha as informações de MQTT, Home Assistant, Hermes e WhatsApp.
+
+### ESP32
+
+1. Entre em `codigoEspCaixaDAgua/include/`.
+2. Copie `secrets.example.h` para `secrets.h`.
+3. Configure as credenciais Wi-Fi e MQTT.
+
+Os arquivos `.env` e `secrets.h` contêm informações
+sensíveis e não devem ser enviados ao repositório.
+
