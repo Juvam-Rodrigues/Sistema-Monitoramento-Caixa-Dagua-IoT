@@ -9,3 +9,6 @@ BotWhatsapp/.env
 codigoEspCaixaDAgua/include/secrets.h
 codigoEspCaixaDAgua/.vscode
 codigoEspCaixaDAgua/.pio
+
+#yml do dashboard e automações do HA
+HomeAssistant/*
