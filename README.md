@@ -7,13 +7,19 @@ A ideia é acompanhar o volume de água em tempo real, consultar informações p
 ## 🚀 Funcionalidades
 
 - 📡 Monitoramento do nível de água utilizando ESP32 e sensor ultrassônico.
-- 📊 Cálculo do volume de água em litros e da porcentagem da caixa.
+- 📊 Cálculo do volume de água em litros e da porcentagem de ocupação da caixa.
 - 🔄 Comunicação entre os dispositivos utilizando MQTT.
 - 🏠 Integração com Home Assistant para acompanhar os dados e configurar automações.
 - 🚨 Envio de alertas automáticos pelo WhatsApp.
 - 🤖 Integração com o agente Hermes para interpretar mensagens e responder às solicitações do usuário.
+- 🎙️ Recebimento de mensagens de áudio pelo WhatsApp, com transcrição utilizando Whisper.
 - 🔌 Integração com ferramentas MCP para consultar o volume, a porcentagem e o histórico de medições.
 - 📈 Consulta ao histórico dos dados da caixa d'água.
+- 💧 Cadastro de equipamentos e atividades domésticas com seus respectivos consumos estimados de água.
+- 📋 Listagem dos gastos de água cadastrados.
+- 🛡️ Verificação da disponibilidade de água para realizar atividades, considerando uma reserva mínima.
+- 🗑️ Exclusão de equipamentos e atividades cadastrados mediante confirmação do usuário.
+- 📁 Armazenamento dos gastos de água em arquivo JSON.
 
 ## 🛠️ Tecnologias utilizadas
 
