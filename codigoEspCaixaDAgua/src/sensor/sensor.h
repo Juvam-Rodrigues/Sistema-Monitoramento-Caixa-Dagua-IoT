@@ -51,6 +51,7 @@ class Sensor{
         float obterPorcentagem();
         float obterAlturaAgua();
         float obterDistanciaDoSensorAteAgua();
+        float obterVolumeMaximoCaixa();
         
 };
 #endif

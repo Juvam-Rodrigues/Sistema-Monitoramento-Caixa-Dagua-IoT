@@ -25,6 +25,7 @@ class Mqtt{
 
         //topicos 
         const char* topicoVolume = "caixa/volume";
+        const char* topicoVolumeMaximo = "caixa/volume/max";
         const char* topicoVolumePorcentagem = "caixa/volume/porcentagem";
         const char* topicoDistancia = "caixa/distancia-sensor";
         const char* topicoAltura = "caixa/altura";

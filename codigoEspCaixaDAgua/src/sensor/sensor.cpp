@@ -170,6 +170,9 @@ float Sensor::obterDistanciaDoSensorAteAgua(){
     return distanciaAlturaCalculada;
 }
 
+float Sensor::obterVolumeMaximoCaixa(){
+    return volumeTotalCaixa;
+}
 
 float Sensor::obterPorcentagem(){
     return (volumeMedidoFinal * 100) / volumeTotalCaixa;

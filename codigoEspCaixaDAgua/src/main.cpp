@@ -39,6 +39,9 @@ void loop()
             String mensagem = String(sensor.obterVolume(), 2);
             mqtt.publicar(mqtt.topicoVolume, mensagem.c_str());
 
+            mensagem = String(sensor.obterVolumeMaximoCaixa(), 2);
+            mqtt.publicar(mqtt.topicoVolumeMaximo, mensagem.c_str());
+
             mensagem = String(sensor.obterDistanciaDoSensorAteAgua(), 2);
             mqtt.publicar(mqtt.topicoDistancia, mensagem.c_str());
 
