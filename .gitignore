@@ -4,6 +4,7 @@ BotWhatsapp/.wwebjs_auth/
 BotWhatsapp/.wwebjs_cache/
 BotWhatsapp/audios/
 BotWhatsapp/.env
+BotWhatsapp/src/agente/funcoesPersonalizadas/gastoAgua/gastos_agua.json
 
 # Código ESP32
 codigoEspCaixaDAgua/include/secrets.h

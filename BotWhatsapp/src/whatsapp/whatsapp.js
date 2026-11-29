@@ -70,7 +70,7 @@ whatsapp.on('message_create', async (mensagem) => {
 
             await whatsapp.sendMessage(
                 destinarioDaMinhaConta,
-                '[bot]✅Comando já encaminhado. Em no máximo ' + agente.tempoMaximoRespostaAgente + 's, o agente responderá.'
+                '[bot] ✅Comando já encaminhado. Em no máximo ' + agente.tempoMaximoRespostaAgente + 's, o agente responderá.'
             );
             mqtt.publicarMsgTopico(mqtt.topicoEntrada, comando);
         }
